@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Landing Page</title>
+        <style>
+            .main{
+            width:100%;
+            background:linear-gradient(to top,rgba(0,0,0,0.4)40% , rgba(0,0,0,0.4)40%),url(bg.png);
+            background-position: center ;
+            background-size:cover;
+            height:109vh; 
+            }
+            .nav{
+                width:100%;
+                height:50px;
+                background-color:rgba(0,0,0,0.5);
+                color:white;
+                text-align:center;
+                padding-top:10px;
+                padding-bottom:10px;
+            }
+            .box{
+                display:grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .card{
+                width:200px;
+                height:200px;
+                background-color:rgba(0,0,0,0.5);
+                text-align:center;
+                padding-top:15px;
+                padding-left:10px;
+                padding-right:10px;
+                margin-left:20px;
+                margin-top:20px;
+                border-radius:10px;
+            }
+            .card h2{
+                color:orange;
+                font-size:20px;
+            }
+            .card p{
+                color:white;
+                font-size:15px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="main">
+            <div class="nav">
+                <h3>Our Features</h3>
+            </div>
+            <div class="box">
+                <div class="card">
+                    <h2>🌡️ Smart Temperature Display</h2>
+                    <p>Shows drink temperature.</p>
+                </div>
+                <div class="card">
+                    <h2>💧Hydration Reminder</h2>
+                    <p>Reminds you to stay hydrated.</p>
+                </div>
+                <div class="card">
+                    <h2>🔋 Long Battery Life</h2>
+                    <p>Lasts for weeks on a single charge.</p>
+                </div>
+                <div class="card">
+                    <h2>🌿 Eco-Friendly Materials</h2>
+                    <p>Made from sustainable materials.</p>
+                </div>
+                <div class="card">
+                    <h2>❄️ 24-Hour Insulation</h2>
+                    <p>Keeps drinks cold for up to 24 hours.</p>
+                </div>
+                <div class="card">
+                    <h2>🚰 Leak-Proof Design</h2>
+                    <p>Prevents spills and leaks.</p>
+                </div>
+            </div>
+        </div>
+    
+    </body>
+</html>
